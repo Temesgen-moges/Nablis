@@ -556,19 +556,19 @@ const TsehayApp = () => {
         title: 'Stories of Hope and Healing',
         items: [
           {
-            text: 'Nablis helped me find a therapist who understands my cultural background. For the first time, I feel truly heard.',
+            text: '"I hope Nablis provides a safe, judgment-free space for healing, helping to break down the stigma around mental health in our community and encouraging more people to seek help when it is released.',
             author: 'Alem, Addis Ababa',
-            role: 'Client for 6 months'
+            role: 'waiting for therapy'
           },
           {
-            text: 'As a busy professional, the convenience of online sessions has been life-changing. I can prioritize my mental health without disrupting my schedule.',
+            text: '"As a busy professional, I am expecting Nablis online sessions to be life-changing, allowing me to prioritize my mental health conveniently without disrupting my schedule when it is released."',
             author: 'Daniel, Hawassa',
-            role: 'Client for 3 months'
+            role: 'waiting for therapy'
           },
           {
-            text: 'The stigma around mental health in our community made me hesitant to seek help. Nablis provided a safe, judgment-free space for my healing journey.',
+            text: '"I am expecting Nablis to provide a safe and judgment-free space, giving people like me, who were hesitant due to the community stigma around mental health, a way to start our healing journey when it is released."',
             author: 'Meron, Dire Dawa',
-            role: 'Client for 1 year'
+            role: 'waiting for therapy'
           }
         ]
       },
